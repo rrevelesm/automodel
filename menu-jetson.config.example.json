@@ -1,0 +1,10 @@
+{
+    "HostIP":  "192.168.X.X",
+    "User":  "automodel",
+    "Port":  22,
+    "Key":  "NOMBRE_DE_TU_LLAVE_SSH",
+    "LocalSyncDir":  "C:\ruta\a\tu\repo\Documentos\automodel",
+    "RemoteSyncDir":  "~/Documentos/automodel",
+    "PioDefaultEnv":  "uno",
+    "PioActiveSketch":  "sketches\\uno\\hola_mundo.cpp"
+}

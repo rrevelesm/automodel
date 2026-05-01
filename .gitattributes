@@ -1,0 +1,5 @@
+* text=auto
+
+# Asegurar LF en scripts para Linux (Jetson)
+*.sh text eol=lf
+

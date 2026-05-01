@@ -1,0 +1,29 @@
+# Llaves SSH - NUNCA subir al repositorio
+automodel123
+automodel123.pub
+*.pem
+id_rsa
+id_ed25519
+
+# Configuración local con IPs y rutas personales
+menu-jetson.config.json
+menu-pio.config
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Claude Code local settings
+.claude/
+
+# OS / tooling
+.vscode/
+Thumbs.db
+Desktop.ini
+
